@@ -1,0 +1,11 @@
+{
+    "Silhouette Score": 0.3846273638117924,
+    "Davies-Bouldin Index": 1.4220417760801354,
+    "Calinski-Harabasz Score": 6597.142260794982,
+    "Inertie (WSSSE)": 402089.21183678694,
+    "Cluster Distribution": {
+        "0": 9049,
+        "1": 4618,
+        "2": 6068
+    }
+}

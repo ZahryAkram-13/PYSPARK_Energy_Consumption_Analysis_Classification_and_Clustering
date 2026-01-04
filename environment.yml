@@ -1,0 +1,12 @@
+name: pyspark
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pyspark=3.5.1
+  - openjdk=17
+  - ipykernel
+  - jupyterlab
+  - streamlit
+  - plotly
+prefix: /home/yopparay/miniconda3/envs/pyspark

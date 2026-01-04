@@ -1,0 +1,220 @@
+# ============================================================================
+# Professional .gitignore for PySpark ML Project
+# ============================================================================
+
+# ============================================================================
+# Python
+# ============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+pyspark/
+
+# ============================================================================
+# Jupyter Notebook
+# ============================================================================
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IPython
+profile_default/
+ipython_config.py
+
+# ============================================================================
+# PySpark / Spark
+# ============================================================================
+# Spark warehouse and metastore
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Spark temporary files
+*.parquet/_temporary/
+*.parquet/.spark-staging*
+
+# Checkpoint directories
+checkpoints/
+
+# ============================================================================
+# Data Files (Large datasets)
+# ============================================================================
+# Keep small sample data, ignore large datasets
+# data/raw/*.csv
+# data/raw/*.parquet
+# data/processed/*.csv
+# # Keep processed parquet samples
+# !data/processed/data_sample/
+
+# Temporary data files
+*.tmp
+*.bak
+*.swp
+
+# ============================================================================
+# Machine Learning Models
+# ============================================================================
+# Trained models (usually large)
+models/*.pkl
+models/*.h5
+models/*.pt
+models/*.pth
+models/*.joblib
+models/*.model
+
+# Keep model configs but not weights
+!models/*.json
+!models/*.yaml
+!models/*.yml
+
+# MLflow artifacts (if using MLflow)
+mlruns/
+mlartifacts/
+
+# ============================================================================
+# Logs and Outputs
+# ============================================================================
+logs/
+*.log
+*.out
+*.err
+
+# Streamlit cache
+.streamlit/
+
+# ============================================================================
+# IDEs and Editors
+# ============================================================================
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# ============================================================================
+# Operating System Files
+# ============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================================================
+# Environment and Configuration
+# ============================================================================
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Credentials and secrets
+credentials.json
+secrets.json
+*.pem
+*.key
+*.cert
+
+# ============================================================================
+# Documentation Build
+# ============================================================================
+docs/_build/
+site/
+
+# ============================================================================
+# Miscellaneous
+# ============================================================================
+# Compressed files
+*.zip
+*.tar.gz
+*.rar
+
+# Backup files
+*.backup
+*-backup
+
+# Temporary files
+tmp/
+temp/
+*.cache
