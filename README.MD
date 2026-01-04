@@ -62,7 +62,7 @@ The project uses an energy consumption dataset stored in Parquet format. Key cha
 
 1. **Clone the repository:**
 ```bash
-git clone <repository_url>
+git clone git@github.com:ZahryAkram-13/PYSPARK_Energy_Consumption_Analysis_Classification_and_Clustering.git
 cd project_root
 ```
 
